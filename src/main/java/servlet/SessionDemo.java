@@ -25,12 +25,11 @@ public class SessionDemo  extends HttpServlet{
 				
 				hs.setAttribute("uname", username);
 				
-				
-				RequestDispatcher rs = req.getRequestDispatcher("/HTML/login.html");
-				rs.forward(req, res);
+				 
+		res.sendRedirect("./dashboardSession");
 			}else
 			{
-				res.sendRedirect("/HTML/JSSignup.html");
+				res.sendRedirect("../HTML/JSSignup.html");
 			}
 		}catch(Exception e)
 		{
