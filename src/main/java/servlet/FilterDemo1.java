@@ -13,6 +13,9 @@ import jakarta.servlet.http.HttpServletResponse;
 import jakarta.servlet.http.HttpSession;
 
 @WebFilter("/filterCheck")
+//@WebFilter(urlPatterns = { "/login.jsp", "/dashboard.html", "/SecureServlet" })
+//Intercepts only these three exact files
+
 public class FilterDemo1 implements Filter{
 
 	@Override
